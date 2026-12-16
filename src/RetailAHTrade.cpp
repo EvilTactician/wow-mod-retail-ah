@@ -519,7 +519,7 @@ namespace RetailAH
             sAuctionMgr->AddAItem(item);
             ctx.house->AddAuction(auction);
 
-            session->SendAuctionCommandResult(auction->Id, AUCTION_SELL_ITEM, ERR_AUCTION_OK);
+            session->SendAuctionCommandResult(auction, AUCTION_SELL_ITEM, ERR_AUCTION_OK);
             player->UpdateAchievementCriteria(ACHIEVEMENT_CRITERIA_TYPE_CREATE_AUCTION, 1);
 
             if (session->HasPermission(rbac::RBAC_PERM_LOG_GM_TRADE))
