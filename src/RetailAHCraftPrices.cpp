@@ -39,6 +39,7 @@
 #include "ObjectMgr.h"
 #include "Player.h"
 #include "World.h"
+#include "WorldConfig.h"
 #include "Config.h"
 #include "SpellInfo.h"
 #include "SpellMgr.h"
